@@ -42,83 +42,6 @@
     }
   },
   {
-    "id": "kakao-P-14579",
-    "title": "카카오프렌즈 일러스트레이터_어시스턴트",
-    "companyId": "kakao",
-    "platform": "기업 홈페이지",
-    "location": "경기 판교",
-    "career": "경력무관",
-    "employmentType": "정규직",
-    "postedAt": "2026-10-29",
-    "deadline": null,
-    "tags": [
-      "카카오"
-    ],
-    "jdSummary": "카카오프렌즈는 일상의 즐거움을 전하는 캐릭터 라이프스타일 브랜드입니다.\n카카오프렌즈 상품 조직은 카카오프렌즈 IP를 활용해 온 오프라인 PB\n상품을 기획•디자인하며, 팬들에게 매력적인 브랜드 경험을 제공합니다.\n이를",
-    "jdFull": [
-      "카카오프렌즈는 일상의 즐거움을 전하는 캐릭터 라이프스타일 브랜드입니다.\n카카오프렌즈 상품 조직은 카카오프렌즈 IP를 활용해 온 오프라인 PB\n상품을 기획•디자인하며, 팬들에게 매력적인 브랜드 경험을 제공합니다.\n이를 통해 캐릭터를 사랑하는 팬들에게 더욱 매력적인\nIP 상품과 콘텐츠로 그 즐거움을 전달하고 있습니다.",
-      "자세한 자격요건과 우대사항은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://careers.kakao.com/jobs/P-14579",
-    "aiAnalysis": {
-      "coreSkills": [
-        "원본 공고에서 상세 내용을 확인해주세요"
-      ],
-      "requiredTools": [
-        "Figma"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "디자인",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
-    "id": "kakao-P-14570",
-    "title": "카카오 비즈니스 마케팅 디자인_어시스턴트 ",
-    "companyId": "kakao",
-    "platform": "기업 홈페이지",
-    "location": "경기 판교",
-    "career": "경력무관",
-    "employmentType": "정규직",
-    "postedAt": "2026-10-20",
-    "deadline": null,
-    "tags": [
-      "카카오",
-      "Figma",
-      "Illustrator"
-    ],
-    "jdSummary": "카카오톡 비즈니스마케팅팀은 유저/서비스/비즈니스를 유기적으로 연결하여, 카카오비즈니스, 카카오맵을 비롯해 다양한 카카오 서비스 안에서 자연스럽게 즐기고 참여할 수 있는 새로운 경험을 만들어갑니다.",
-    "jdFull": [
-      "카카오톡 비즈니스마케팅팀은 유저/서비스/비즈니스를 유기적으로 연결하여, 카카오비즈니스, 카카오맵을 비롯해 다양한 카카오 서비스 안에서 자연스럽게 즐기고 참여할 수 있는 새로운 경험을 만들어갑니다.",
-      "자세한 자격요건과 우대사항은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://careers.kakao.com/jobs/P-14570",
-    "aiAnalysis": {
-      "coreSkills": [
-        "원본 공고에서 상세 내용을 확인해주세요"
-      ],
-      "requiredTools": [
-        "Figma",
-        "Illustrator"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "Figma",
-          "count": 1
-        },
-        {
-          "keyword": "Illustrator",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "toss-4326315003",
     "title": "Product Designer",
     "companyId": "toss",
@@ -126,7 +49,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스"
@@ -160,7 +83,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -210,7 +133,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -245,7 +168,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -296,7 +219,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -337,7 +260,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스",
@@ -376,40 +299,6 @@
     }
   },
   {
-    "id": "toss-7816833003",
-    "title": "Design Staff (Product Designer)",
-    "companyId": "toss",
-    "platform": "기업 홈페이지",
-    "location": "서울",
-    "career": "경력 3~5년",
-    "employmentType": "정규직",
-    "postedAt": "2026-12-01",
-    "deadline": null,
-    "tags": [
-      "토스"
-    ],
-    "jdSummary": "📢 최고의 사용자 경험, 함께 만들어나가요\n 누구에게나 상식적이고, 최고의 경험을 제공하는 금융 서비스를 함께 만들어나가고 싶으신가요?\n 토스에서는 월간 1,700만 명의 사용자에게 사랑받는 토스 앱의 사용자 경험",
-    "jdFull": [
-      "자세한 업무 내용과 자격요건은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://toss.im/career/job-detail?gh_jid=7816833003",
-    "aiAnalysis": {
-      "coreSkills": [
-        "원본 공고에서 상세 내용을 확인해주세요"
-      ],
-      "requiredTools": [
-        "Figma"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "디자인",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "toss-4208133003",
     "title": "Global UX Researcher",
     "companyId": "toss",
@@ -417,7 +306,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스",
@@ -445,61 +334,6 @@
     }
   },
   {
-    "id": "toss-7913976003",
-    "title": "Marketing Design Assistant",
-    "companyId": "toss",
-    "platform": "기업 홈페이지",
-    "location": "서울",
-    "career": "경력무관",
-    "employmentType": "계약직",
-    "postedAt": "2026-12-01",
-    "deadline": null,
-    "tags": [
-      "토스증권",
-      "Figma",
-      "Photoshop"
-    ],
-    "jdSummary": "합류하면 함께할 업무예요\n Marketing Design Assistant는 Marketing Manager와 협업하며 광고 성과 향상을 위한 디지털 크리에이티브를 제작하고 개선해요.\n 토스증권의 대내외 디자인 커뮤",
-    "jdFull": [
-      "자세한 업무 내용과 자격요건은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://toss.im/career/job-detail?gh_jid=7913976003",
-    "aiAnalysis": {
-      "coreSkills": [
-        "브랜딩"
-      ],
-      "requiredTools": [
-        "Figma",
-        "Photoshop",
-        "Illustrator",
-        "After Effects"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "Figma",
-          "count": 1
-        },
-        {
-          "keyword": "Photoshop",
-          "count": 1
-        },
-        {
-          "keyword": "Illustrator",
-          "count": 1
-        },
-        {
-          "keyword": "After Effects",
-          "count": 1
-        },
-        {
-          "keyword": "브랜딩",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "toss-7983321003",
     "title": "User Interview Assistant",
     "companyId": "toss",
@@ -507,7 +341,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스",
@@ -535,6 +369,41 @@
     }
   },
   {
+    "id": "toss-8216900003",
+    "title": "UX Research Operations Specialist",
+    "companyId": "toss",
+    "platform": "기업 홈페이지",
+    "location": "서울",
+    "career": "경력무관",
+    "employmentType": "계약직",
+    "postedAt": "2026-12-02",
+    "deadline": null,
+    "tags": [
+      "토스플레이스",
+      "리서치"
+    ],
+    "jdSummary": "토스플레이스에 합류하시면 이런 경험을 할 수 있어요\n  매장 사장님처럼 만나기 어려운 B2B 고객을 직접 찾고 섭외하며, 리서치 요청부터 결과 공유까지 운영 전 과정을 처음부터 끝까지 경험해요.\n  전화 인터뷰 결과",
+    "jdFull": [
+      "자세한 업무 내용과 자격요건은 원본 공고에서 확인해주세요."
+    ],
+    "originalUrl": "https://toss.im/career/job-detail?gh_jid=8216900003",
+    "aiAnalysis": {
+      "coreSkills": [
+        "리서치"
+      ],
+      "requiredTools": [
+        "Figma"
+      ],
+      "preferred": [],
+      "keywords": [
+        {
+          "keyword": "리서치",
+          "count": 26
+        }
+      ]
+    }
+  },
+  {
     "id": "toss-8040939003",
     "title": "UX Writer (Japan)",
     "companyId": "toss",
@@ -542,7 +411,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -582,7 +451,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -617,7 +486,7 @@
     "location": "경기 성남시 분당구",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": "2026-12-09",
     "tags": [
       "네이버",
@@ -652,7 +521,7 @@
     "location": "경기 성남시 분당구",
     "career": "신입",
     "employmentType": "인턴",
-    "postedAt": "2026-12-01",
+    "postedAt": "2026-12-02",
     "deadline": "2026-12-09",
     "tags": [
       "네이버",
