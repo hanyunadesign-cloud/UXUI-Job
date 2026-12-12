@@ -1,83 +1,5 @@
 [
   {
-    "id": "kakao-P-14557",
-    "title": "Product Designer (경력)",
-    "companyId": "kakao",
-    "platform": "기업 홈페이지",
-    "location": "경기 판교",
-    "career": "경력 5년 이상",
-    "employmentType": "정규직",
-    "postedAt": "2026-09-29",
-    "deadline": null,
-    "tags": [
-      "카카오",
-      "프로토타이핑",
-      "인터랙션"
-    ],
-    "jdSummary": "카카오톡 및 AI 기반의 사용자 경험을 설계하는 디자인 조직입니다.\n기존 서비스 UI/UX를 넘어 생성형 AI, Agent 멀티모달 등 새로운 인터랙션을 실제 서비스 경험으로 구체화하고 빠르게 검증하는 역할을 수행합",
-    "jdFull": [
-      "카카오톡 및 AI 기반의 사용자 경험을 설계하는 디자인 조직입니다.\n기존 서비스 UI/UX를 넘어 생성형 AI, Agent 멀티모달 등 새로운 인터랙션을 실제 서비스 경험으로 구체화하고 빠르게 검증하는 역할을 수행합니다.",
-      "자세한 자격요건과 우대사항은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://careers.kakao.com/jobs/P-14557",
-    "aiAnalysis": {
-      "coreSkills": [
-        "프로토타이핑",
-        "인터랙션"
-      ],
-      "requiredTools": [
-        "Figma"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "프로토타이핑",
-          "count": 3
-        },
-        {
-          "keyword": "인터랙션",
-          "count": 2
-        }
-      ]
-    }
-  },
-  {
-    "id": "kakao-P-14600",
-    "title": "카카오프렌즈 상품 디자인_어시스턴트",
-    "companyId": "kakao",
-    "platform": "기업 홈페이지",
-    "location": "경기 판교",
-    "career": "경력무관",
-    "employmentType": "정규직",
-    "postedAt": "2026-12-03",
-    "deadline": null,
-    "tags": [
-      "카카오",
-      "리서치"
-    ],
-    "jdSummary": "카카오프렌즈는 일상의 즐거움을 주는 캐릭터 라이프 스타일 브랜드 입니다.\n카카오프렌즈 상품 조직은 카카오프렌즈 IP(캐릭터)를 활용하여 온/오프 채널에서 판매되는 PB 상품을 기획하고 디자인하여, 캐릭터 상품 전반에",
-    "jdFull": [
-      "카카오프렌즈는 일상의 즐거움을 주는 캐릭터 라이프 스타일 브랜드 입니다.\n카카오프렌즈 상품 조직은 카카오프렌즈 IP(캐릭터)를 활용하여 온/오프 채널에서 판매되는 PB 상품을 기획하고 디자인하여, 캐릭터 상품 전반에 걸친 풍부한 브랜드 경험을 제공합니다. 이를 통해 캐릭터를 사랑하는 팬들에게 더욱 매력적인 IP 상품과 콘텐츠로 그 즐거움을 전달하고 있습니다.",
-      "자세한 자격요건과 우대사항은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://careers.kakao.com/jobs/P-14600",
-    "aiAnalysis": {
-      "coreSkills": [
-        "리서치"
-      ],
-      "requiredTools": [
-        "Figma"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "리서치",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "toss-4326315003",
     "title": "Product Designer",
     "companyId": "toss",
@@ -85,7 +7,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스"
@@ -119,7 +41,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -169,7 +91,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -204,7 +126,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -255,7 +177,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -296,7 +218,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스",
@@ -342,7 +264,7 @@
     "location": "서울",
     "career": "경력 5년 이상",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스",
@@ -377,7 +299,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스",
@@ -412,7 +334,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스",
@@ -447,7 +369,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -482,7 +404,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -522,7 +444,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-11",
+    "postedAt": "2026-12-12",
     "deadline": null,
     "tags": [
       "토스플레이스",
