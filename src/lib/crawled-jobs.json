@@ -85,7 +85,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -135,7 +135,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스"
@@ -169,7 +169,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -197,57 +197,6 @@
     }
   },
   {
-    "id": "toss-7779710003",
-    "title": "Visual Design Assistant",
-    "companyId": "toss",
-    "platform": "기업 홈페이지",
-    "location": "서울",
-    "career": "경력무관",
-    "employmentType": "계약직",
-    "postedAt": "2026-12-18",
-    "deadline": null,
-    "tags": [
-      "토스증권",
-      "Figma",
-      "Photoshop"
-    ],
-    "jdSummary": "합류하면 함께할 업무예요\n 토스증권의 Visual Design Assistant는 Visual Designer와 협업해요.\n 대내외 디자인 커뮤니케이션에 필요한 다양한 이미지, 콘텐츠 디자인을 진행해요.\n 제품 내 ",
-    "jdFull": [
-      "자세한 업무 내용과 자격요건은 원본 공고에서 확인해주세요."
-    ],
-    "originalUrl": "https://toss.im/career/job-detail?gh_jid=7779710003",
-    "aiAnalysis": {
-      "coreSkills": [
-        "원본 공고에서 상세 내용을 확인해주세요"
-      ],
-      "requiredTools": [
-        "Figma",
-        "Photoshop",
-        "Illustrator",
-        "After Effects"
-      ],
-      "preferred": [],
-      "keywords": [
-        {
-          "keyword": "Figma",
-          "count": 1
-        },
-        {
-          "keyword": "Photoshop",
-          "count": 1
-        },
-        {
-          "keyword": "Illustrator",
-          "count": 1
-        },
-        {
-          "keyword": "After Effects",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "id": "toss-8006738003",
     "title": "Visual Designer (Brand)",
     "companyId": "toss",
@@ -255,7 +204,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -296,7 +245,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스",
@@ -342,7 +291,7 @@
     "location": "서울",
     "career": "경력 5년 이상",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스",
@@ -377,7 +326,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스",
@@ -412,7 +361,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -452,7 +401,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스",
@@ -487,7 +436,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -522,7 +471,7 @@
     "location": "경기 성남시 분당구",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-18",
+    "postedAt": "2026-12-19",
     "deadline": "2027-01-03",
     "tags": [
       "네이버",
