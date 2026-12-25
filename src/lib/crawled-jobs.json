@@ -42,6 +42,47 @@
     }
   },
   {
+    "id": "kakao-P-14624",
+    "title": "프렌즈리테일 리테일스튜디오(인테리어)",
+    "companyId": "kakao",
+    "platform": "기업 홈페이지",
+    "location": "경기 장소 무관",
+    "career": "경력 1~3년",
+    "employmentType": "정규직",
+    "postedAt": "2026-12-24",
+    "deadline": null,
+    "tags": [
+      "카카오",
+      "Sketch",
+      "리서치"
+    ],
+    "jdSummary": "카카오프렌즈의 브랜드와 캐릭터를 담은 오프라인 공간을 기획하고\n디자인하는 조직입니다. 고객 경험 전반을 통합적으로 기획하고 설계해\n차별화된 오프라인 환경을 구현합니다.",
+    "jdFull": [
+      "카카오프렌즈의 브랜드와 캐릭터를 담은 오프라인 공간을 기획하고\n디자인하는 조직입니다. 고객 경험 전반을 통합적으로 기획하고 설계해\n차별화된 오프라인 환경을 구현합니다.",
+      "자세한 자격요건과 우대사항은 원본 공고에서 확인해주세요."
+    ],
+    "originalUrl": "https://careers.kakao.com/jobs/P-14624",
+    "aiAnalysis": {
+      "coreSkills": [
+        "리서치"
+      ],
+      "requiredTools": [
+        "Sketch"
+      ],
+      "preferred": [],
+      "keywords": [
+        {
+          "keyword": "Sketch",
+          "count": 2
+        },
+        {
+          "keyword": "리서치",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
     "id": "kakao-P-14600",
     "title": "카카오프렌즈 상품 디자인_어시스턴트",
     "companyId": "kakao",
@@ -85,7 +126,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스"
@@ -119,7 +160,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스",
@@ -154,7 +195,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -189,7 +230,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스뱅크",
@@ -230,7 +271,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스",
@@ -276,7 +317,7 @@
     "location": "서울",
     "career": "경력 5년 이상",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스",
@@ -311,7 +352,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "정규직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스증권",
@@ -344,6 +385,40 @@
     }
   },
   {
+    "id": "toss-7551680003",
+    "title": "Product Design Assistant",
+    "companyId": "toss",
+    "platform": "기업 홈페이지",
+    "location": "서울",
+    "career": "경력무관",
+    "employmentType": "계약직",
+    "postedAt": "2026-12-25",
+    "deadline": null,
+    "tags": [
+      "토스뱅크"
+    ],
+    "jdSummary": "합류하면 함께할 업무예요\n 은행을 가장 효율적으로 운영할 수 있는 토스뱅크 인터널 데스크탑 제품의 디자인을 서포트해요.\n 한 스쿼드에 속해 디자인부터 배포, 그리고 이터레이션까지의 전체 사이클을 경험할 수 있어요.\n",
+    "jdFull": [
+      "자세한 업무 내용과 자격요건은 원본 공고에서 확인해주세요."
+    ],
+    "originalUrl": "https://toss.im/career/job-detail?gh_jid=7551680003",
+    "aiAnalysis": {
+      "coreSkills": [
+        "원본 공고에서 상세 내용을 확인해주세요"
+      ],
+      "requiredTools": [
+        "Figma"
+      ],
+      "preferred": [],
+      "keywords": [
+        {
+          "keyword": "디자인",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
     "id": "toss-8216900003",
     "title": "UX Research Operations Specialist",
     "companyId": "toss",
@@ -351,7 +426,7 @@
     "location": "서울",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": null,
     "tags": [
       "토스플레이스",
@@ -386,7 +461,7 @@
     "location": "경기 성남시 분당구",
     "career": "신입",
     "employmentType": "인턴",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": "2027-01-03",
     "tags": [
       "네이버",
@@ -421,7 +496,7 @@
     "location": "경기 성남시 분당구",
     "career": "신입",
     "employmentType": "인턴",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": "2027-01-03",
     "tags": [
       "네이버",
@@ -456,7 +531,7 @@
     "location": "경기 성남시 분당구",
     "career": "경력무관",
     "employmentType": "계약직",
-    "postedAt": "2026-12-24",
+    "postedAt": "2026-12-25",
     "deadline": "2027-01-03",
     "tags": [
       "네이버",
